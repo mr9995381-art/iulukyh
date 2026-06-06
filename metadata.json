@@ -1,0 +1,6 @@
+{
+  "name": "متجر أنيق للملابس",
+  "description": "متجر إلكتروني متكامل لبيع وتصفح أحدث الأزياء والملابس العصرية بكل سهولة مع فئات متعددة، سلة مشتريات ديناميكية، وتصفية متقدمة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
